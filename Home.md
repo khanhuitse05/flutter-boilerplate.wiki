@@ -1,21 +1,15 @@
 # Welcome to my Flutter Boilerplate!
-- [Design](./Designs)
-- [Code Structure](./Code-structure)
 
-# Components
-- [Common Components](./Common-Components)
-- [Section Group](./Section-Group)
-- [Header](./Header)
-- [List Card](./ListCard)
-- [Chat Modal](./Modal-Chat)
-- [Ask Question Modal](./Modal-Ask-a-question)
-- [Form Component](./Form-Component)
+# Learn more
+- [A tour of the Dart language](https://dart.dev/guides/language/language-tour#variables): Try with [dartpad](https://dartpad.dartlang.org)
+- [Flutter for React Native developers](https://flutter.dev/docs/get-started/flutter-for/react-native-devs)
+- [Gallery App by Flutter team](https://flutter.github.io/samples/gallery.html)
+- [All Samples](https://flutter.github.io/samples/#)
+- [Flutter widget index](https://flutter.dev/docs/reference/widgets): More widget [Flutter Widget Livebook](https://flutter-widget.live/basics/introduction)
+- [Defualt Text Theme](https://api.flutter.dev/flutter/material/TextTheme-class.html)
 
-# Technical Document
-- [Message & AcctionCable](./Message-&-AcctionCable)
+# Learn more
+- [Flutter Tip](./flutter-tip)
 
-# API
-- [Common API](./API-docs)
-- [API Livestream](./API-Livestream)
-- [API Exhibitors](./API-Exhibitors)
-- [Action cable](./Action-Cable)
+# Boilerplate
+- [Technical Document](./technical-document)
