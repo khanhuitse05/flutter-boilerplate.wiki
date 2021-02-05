@@ -100,11 +100,9 @@ Fork from: [Tarikul711](https://github.com/Tarikul711/flutter-development-roadma
 		* Kotlin
 		* App Siging
 		* Google Play Store
-		* In App Purchase
 	* ios
 		* Xcode
 		* Swift
-		* Objective-C
 		* Apple Certification
 		* AppStore
 
