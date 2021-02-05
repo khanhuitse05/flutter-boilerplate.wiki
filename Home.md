@@ -10,7 +10,7 @@
 - [Flutter widget index](https://flutter.dev/docs/reference/widgets): More widget [Flutter Widget Livebook](https://flutter-widget.live/basics/introduction)
 - [Defualt Text Theme](https://api.flutter.dev/flutter/material/TextTheme-class.html)
 
-# Learn more
+# Document
 - [Flutter Tip](./flutter-tip)
 
 # Boilerplate
