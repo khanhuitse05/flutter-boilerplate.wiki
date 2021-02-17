@@ -3,9 +3,10 @@
 ### 1, Dart language
 - [A tour of the Dart language](https://dart.dev/guides/language/language-tour): Try with [dartpad](https://dartpad.dartlang.org)
 
-### 2, If you have experience in React Native
+### 2, If you have experience in ReactJS or React Native
 
 - [Flutter for React Native developers](https://flutter.dev/docs/get-started/flutter-for/react-native-devs)
+- [Flutter for Web developers](https://flutter.dev/docs/get-started/flutter-for/web-devs)
 
 ### 3, Write your first Flutter app
 -  [Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
