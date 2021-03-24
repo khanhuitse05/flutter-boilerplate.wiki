@@ -29,3 +29,15 @@ Sometimes you just want to know the height of the notch or swipe control at the 
 MediaQuery.of(context).padding.top
 MediaQuery.of(context).padding.bottom
 ```
+
+### How would you execute code only in debug mode?
+```
+import 'package:flutter/foundation.dart' as Foundation;   
+
+... 
+if (Foundation.kReleaseMode){ // is Release Mode ??  
+    print('release mode');  
+} else {  
+    print('debug mode');  
+} 
+```
