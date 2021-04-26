@@ -12,6 +12,7 @@
 
 # Document
 - [Flutter Tip](./flutter-tip)
+- [Git Versionning and Code Reviews](./Git-Versionning-and-Code-Reviews)
 
 # Boilerplate
 - [Technical Document](./technical-document)
